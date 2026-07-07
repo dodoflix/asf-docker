@@ -1,0 +1,15 @@
+# Real bot/global configs contain plaintext Steam credentials and the
+# IPC password -- never commit these, only the .example templates.
+config/*.json
+!config/*.json.example
+!config/IPC.config
+
+config/*.db
+config/*.bin
+config/*.crash
+config/logs/
+config/log.txt
+
+# Third-party plugin binaries: fetch these yourself per plugins/README.md,
+# don't vendor them in the repo (licensing + staleness).
+plugins/*/

@@ -1,0 +1,8 @@
+{
+	"AcceptGifts": true,
+	"Enabled": true,
+	"SteamLogin": "your_steam_username",
+	"SteamPassword": "your_steam_password",
+	"EnableFreePackages": true,
+	"PauseFreePackagesWhilePlaying": true
+}

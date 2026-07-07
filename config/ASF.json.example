@@ -1,0 +1,7 @@
+{
+	"Headless": true,
+	"IPCPassword": "CHANGE_ME",
+	"ASFEnhance": {
+		"AutoClaimItemBotNames": "BotName"
+	}
+}
